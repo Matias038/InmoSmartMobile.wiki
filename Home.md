@@ -1,11 +1,8 @@
-Welcome to the InmoSmartMobile wiki!
-
-
 # Sistema móvil de gestión inmobiliaria
 
 ## Descripción
 
-INMOSMART Mobile, es  una aplicación móvil desarrollada como una extensión del sistema web INMOSMART realizado durante el primer cuatrimestre de la Tecnicatura en Desarrollo Web y Aplicaciones Digitales.
+INMOSMART Mobile, es una aplicación móvil desarrollada como una extensión del sistema web INMOSMART realizado durante el primer cuatrimestre de la Tecnicatura en Desarrollo Web y Aplicaciones Digitales.
 
 La aplicación móvil tiene como finalidad facilitar el acceso desde dispositivos móviles a las principales funcionalidades del sistema de gestión inmobiliaria, permitiendo a los usuarios consultar información de propiedades e interactúen con los servicios disponibles mediante una interfaz adaptada a las características de dispositivos móviles.
 
@@ -18,8 +15,6 @@ El sistema permitirá a los usuarios acceder desde dispositivos móviles a funci
 - Visualización del detalle de una propiedad.
 - Consulta de información, imágenes, precio, requisitos y ubicación.
 - Postulación a propiedades.
-- Envío de documentación cuando corresponda.
-- Consulta de información institucional.
 - Acceso a un formulario de contacto.
 
 
